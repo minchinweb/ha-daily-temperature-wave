@@ -24,6 +24,7 @@ in whole degrees Fahrenheit.
 
 ## Installation
 
+<!-- ha-marketplace:exclude-start -->
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=minchinweb&repository=ha-daily-temperature-wave&category=integration)
 
 Or by hand: in HACS, add `https://github.com/minchinweb/ha-daily-temperature-wave`
@@ -38,6 +39,7 @@ Then add the integration:
 or go to **Settings → Devices & Services → Add Integration** and search for
 "Daily Temperature Wave". You can add it more than once (e.g. one wave per
 room), and change the settings later with **Configure**.
+<!-- ha-marketplace:exclude-end -->
 
 After setup, the integration doesn't appear under **Integrations**, because it's a
 service rather than a device. Find it under **Settings → Devices & Services**,
